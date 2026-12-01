@@ -26,7 +26,7 @@
 
 	<!-- Ganti dengan foto Anda: letakkan di static/portrait.jpg -->
 	<img
-		src="/rangga.jpg"
+		src="/awan.jpg"
 		alt="Potret {site.name}"
 		class="pointer-events-none absolute right-0 bottom-0 h-[85%] max-w-[55%] object-contain object-bottom grayscale"
 	/>

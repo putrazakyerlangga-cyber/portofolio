@@ -42,6 +42,14 @@
 			<div class="grid gap-6 md:grid-cols-3">
 				{#each project.highlights as h}
 					<div class="rounded-3xl bg-neutral-200/60 p-8">
+						{#if h.image}
+							<img
+								src={h.image}
+								alt={h.title}
+								loading="lazy"
+								class="mb-6 aspect-4/3 w-full rounded-2xl object-cover"
+							/>
+						{/if}
 						<h3 class="mb-2 text-xl font-medium">{h.title}</h3>
 						<p class="text-neutral-500">{h.desc}</p>
 					</div>
@@ -49,7 +57,7 @@
 			</div>
 		</section>
 
-		<ContactBand title="Let's work together." href="/contact" />
+		<ContactBand title="Let's work together." />
 	</div>
 {:else}
 	<div class="flex flex-col gap-6 px-6 pt-32 md:px-16">
